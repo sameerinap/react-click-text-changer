@@ -13,7 +13,7 @@ function App() {
     "Hello World",
     "Welcome!",
     "You clicked me!",
-    "Nice 👀",
+    "Nice to see you!",
     "Try again!"
   ];
 
@@ -29,11 +29,11 @@ function App() {
     <>
       <Header />
       <section id="center">
-        <div className="hero">
+        {/* <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
           <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
+        </div> */}
         <div>
           <h1>Get started React</h1>
           <p>
@@ -42,15 +42,14 @@ function App() {
         </div>
         <button
           className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
+          onClick={() => setCount((count) => count + 1)}>
           Count is {count}
         </button>
-          <div >
+        
       <button  className="counter" onClick={changeText}>
         {text}
       </button>
-    </div>
+  
       </section>
       <UserInfo />
       <Footer />
